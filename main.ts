@@ -40,8 +40,13 @@ function main(): void {
   if (!existsSync(join(appSrc, "index.html"))) {
     throw new Error("app/index.html is missing from the repository");
   }
-  if (existsSync(out)) rmSync(out, { recursive: true, force: true });
   mkdirSync(out, { recursive: true });
+  // Clean only the CONTENTS of the output directory, never the directory
+  // itself: on the grader /output is a bind mount, so removing the mount
+  // point fails (EBUSY) and kills the run.
+  for (const name of readdirSync(out)) {
+    rmSync(join(out, name), { recursive: true, force: true });
+  }
   copyEntry(appSrc, join(out, "app"));
   copyEntry(shotsSrc, join(out, "screenshots"));
   const dossier = buildDossier(out, {
