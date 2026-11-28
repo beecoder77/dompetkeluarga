@@ -8,6 +8,15 @@ DompetKeluarga — situs anggaran rumah tangga Indonesia: dasbor pemasukan dan p
 
 Situs statis tanpa framework dan tanpa jaringan: semua halaman memakai hash-route (Dasbor, Pemasukan, Pengeluaran, Anggaran, Tabungan, Metodologi), semua kontrol berfungsi — tambah/hapus transaksi, saring kategori, hitung ulang anggaran dari pemasukanmu, dan simulasi menabung dengan bunga yang bisa diubah. Keluarga contoh yang ditampilkan adalah ilustrasi yang bisa diubah; angka acuan nasionalnya nyata (pengeluaran per kapita Susenas Maret 2024, garis kemiskinan September 2024, UMP Jakarta 2025, rata-rata upah buruh Agustus 2024, BI-Rate November 2026), masing-masing dengan sumber dan tahun.
 
+## Screenshots
+
+![Dasbor](ss/01-dashboard.jpg)
+
+![Anggaran 50/30/20](ss/02-anggaran.jpg)
+
+![Kalkulator tabungan](ss/03-tabungan.jpg)
+
+![Tampilan ponsel](ss/04-phone.jpg)
 ## Run it
 
 ```sh
