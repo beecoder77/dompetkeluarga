@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKeluarga — Anggaran Rumah Tangga Indonesia</title>
+<meta name="description" content="DompetKeluarga: dasbor anggaran rumah tangga Indonesia. Catat pemasukan dan pengeluaran, susun anggaran bulanan 50/30/20, dan hitung target tabungan — dengan angka acuan resmi BPS dan Bank Indonesia.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◉</span>
+      <span class="brand-name">DompetKeluarga</span>
+      <span class="brand-tag">Anggaran rumah tangga Indonesia</span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-route="">Dasbor</a>
+      <a href="#/pemasukan" data-route="pemasukan">Pemasukan</a>
+      <a href="#/pengeluaran" data-route="pengeluaran">Pengeluaran</a>
+      <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+      <a href="#/tabungan" data-route="tabungan">Tabungan</a>
+      <a href="#/metodologi" data-route="metodologi">Metodologi</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="foot">
+  <div class="wrap">
+    <p>DompetKeluarga adalah alat bantu anggaran untuk keluarga Indonesia. Angka acuan nasional di situs ini berasal dari
+    <strong>BPS</strong> (Susenas, Sakernas, Berita Resmi Statistik) dan <strong>Bank Indonesia</strong>, masing-masing dengan
+    sumber dan tahunnya. Keluarga contoh yang ditampilkan adalah ilustrasi yang bisa diubah — bukan data survei.</p>
+    <p><a href="#/metodologi">Lihat semua sumber &amp; cara membaca →</a></p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="money.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="router.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
